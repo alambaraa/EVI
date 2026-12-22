@@ -65,10 +65,3 @@ El guardado automático usa **oxygen-v2.json** y una copia de respaldo en el dir
 - **Assets/Editor/WorldBuilder.cs** permite reproducir las escenas desde los datos de diseño. **Regenerar escenas y prefabs** sobrescribe las escenas y recursos generados. Guarda una copia de cualquier edición manual antes de usarlo. Para jugar o compilar basta con abrir las escenas existentes.
 - **Oxygen Zero → Compilar** ofrece macOS, Windows x64 y Android. Para recompilar cada destino hace falta su módulo de Unity Hub. En este Mac el soporte de Windows Mono se usó de forma temporal. Android utiliza IL2CPP, ARM64, el JDK, el SDK y el NDK de Unity.
 
-## Referencias y pruebas
-
-Del material de EVI se adaptaron los patrones de ScriptableObject de Week0, movimiento físico y triggers de Week1 y Week7_8, navegación entre escenas de week4_UI, lectura táctil de Week9 y gestión de AudioSource de Week11. Los ejemplos originales permanecen intactos. Se ha empleado física 2D y control cardinal para la cámara cenital.
-
-**Oxygen Zero → Pruebas → Reglas y rutas** comprueba el oxígeno, los límites de los instrumentos, la carga única, la recuperación del guardado y la accesibilidad de los hitos. Usa una partida temporal aislada. El archivo **Verificacion.txt** recoge los resultados de esta entrega y sus límites. **Arte.md** documenta los gráficos, los recursos de origen y las instrucciones de generación. **Capturas** contiene imágenes reales de la ejecución de desarrollo.
-
-Diseño original de Anass Lambaraa para Entretenimiento y Videojuegos. Implementación asistida con Codex.
