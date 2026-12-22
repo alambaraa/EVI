@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c02a0d3c44f784a868ac07f61e984f4b, type: 3}
+  m_Name: Pieza0
+  m_EditorClassIdentifier: Assembly-CSharp::OxygenZero.PieceDefinition
+  id: 0
+  title: Generador
+  location: "Central el\xE9ctrica"
+  instruction: "Arrastra cada cable hasta su s\xEDmbolo o toca los dos extremos."
+  confirm: Conectar
+  success: Circuito cerrado
+  icon: {fileID: -1256941561, guid: 1de9c9cb7bd034ba0b9c13e1286666e9, type: 3}
+  panel: {fileID: 6124471355246660121, guid: fe4a1b8881c6343e19b991602416c48a, type: 3}

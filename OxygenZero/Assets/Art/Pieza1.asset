@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c02a0d3c44f784a868ac07f61e984f4b, type: 3}
+  m_Name: Pieza1
+  m_EditorClassIdentifier: Assembly-CSharp::OxygenZero.PieceDefinition
+  id: 1
+  title: "Dep\xF3sito"
+  location: Planta de bombeo
+  instruction: "Gira las tuber\xEDas para llevar el l\xEDquido desde la entrada hasta
+    la salida."
+  confirm: Presurizar
+  success: Flujo confirmado
+  icon: {fileID: -182903583, guid: 1de9c9cb7bd034ba0b9c13e1286666e9, type: 3}
+  panel: {fileID: 1380726194806133965, guid: f7236430a555b4f6dbdb3d746bda7ca5, type: 3}

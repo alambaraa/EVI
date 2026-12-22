@@ -1,0 +1,118 @@
+OXYGEN ZERO 2.0 · VERIFICACIÓN LOCAL · 22/12/2026
+Unity 6000.3.16f1 · macOS · Apple M2 · Metal
+
+El editor verificó 64 reglas, referencias y rutas. Se completaron dos partidas de prueba en el reproductor de desarrollo de macOS a 1280 × 720 y a 1920 × 1080. Cada una pasó 48 comprobaciones. Se verificaron los controles mediante entradas simuladas, la cruceta en el diseño táctil al 150 % y la carta al 125 %. Las capturas son de la ejecución a 1280 × 720.
+
+La prueba usa una carpeta de guardado temporal. Recorre con Rigidbody2D la ruta de los materiales y los dos pasos de la falla en buggy. Para abreviar los otros viajes, sitúa al jugador en los bancos y acelera parte de la simulación. Asigna recursos para comprobar las nueve compras y ventajas para probar el combate con la reina. Resuelve los cinco instrumentos, mueve la nave para evitar las rocas, fuerza los dos tipos de rescate y comprueba el despegue, los créditos y la continuación. El código de prueba PlayCheck se excluye de las compilaciones de distribución.
+
+La duración de una partida humana y la dificultad no se han medido con jugadores. Windows y Android se compilaron sin ejecutarse en sus dispositivos. Se comprobó el formato PE x64 del ejecutable de Windows. El APK de evaluación lleva firma v2, versión 2.0, código 2, mínimo API 26 y arquitectura arm64-v8a.
+
+El binario de macOS es universal Intel y Apple Silicon, con firma ad hoc sin notarización. El control estricto de codesign pasó al extraer el ZIP en una carpeta temporal local. La carpeta del Escritorio añade metadatos de Finder al paquete .app, que pasa el control normal pero no el estricto en esa ubicación. Para distribuir el juego usa el ZIP que se entrega.
+
+RESULTADOS DEL EDITOR Y COMPILACIONES
+OZ CHECKS OK · 64 verificaciones
+OZ BUILD StandaloneOSX: Succeeded, 0 errores, 171539355 bytes
+OZ BUILD StandaloneWindows64: Succeeded, 0 errores, 153072129 bytes
+OZ BUILD Android: Succeeded, 0 errores, 475133643 bytes
+
+OZ RESOLUTION 1280x720
+OZ PASS inicio en el refugio
+OZ PASS garaje inicial
+OZ PASS ruta real, botín, disparo automático y celda
+OZ PASS almacén y fin de ventajas
+OZ PASS cables del buggy
+OZ PASS reparación táctil del buggy
+OZ PASS subir al buggy
+OZ PASS bajar y esquivar
+OZ PASS nueve mejoras permanentes
+OZ PASS turbo, batería y torreta
+OZ PASS cruce en buggy 0
+OZ PASS cruce en buggy 1
+OZ PASS rescate por daño y penalización
+OZ PASS estación de oxígeno
+OZ PASS bloqueo del motor
+OZ PASS ventaja temporal
+OZ PASS reina derrotada con fuego automático
+OZ PASS registro
+OZ PASS abrir banco 0
+OZ PASS banco resuelto 0
+OZ PASS oxígeno activo y salud protegida 0
+OZ PASS cargar 0
+OZ PASS rescate por oxígeno y retorno de la pieza
+OZ PASS instalar 0
+OZ PASS abrir banco 1
+OZ PASS banco resuelto 1
+OZ PASS oxígeno activo y salud protegida 1
+OZ PASS cargar 1
+OZ PASS instalar 1
+OZ PASS abrir banco 2
+OZ PASS banco resuelto 2
+OZ PASS oxígeno activo y salud protegida 2
+OZ PASS cargar 2
+OZ PASS instalar 2
+OZ PASS abrir banco 3
+OZ PASS banco resuelto 3
+OZ PASS oxígeno activo y salud protegida 3
+OZ PASS cargar 3
+OZ PASS instalar 3
+OZ PASS abrir banco 4
+OZ PASS banco resuelto 4
+OZ PASS oxígeno activo y salud protegida 4
+OZ PASS cargar 4
+OZ PASS instalar 4
+OZ PASS consola final
+OZ PASS despegue
+OZ PASS créditos y continuación
+OZ PASS reanudación completa
+OZ PLAY OK
+
+OZ RESOLUTION 1920x1080
+OZ PASS inicio en el refugio
+OZ PASS garaje inicial
+OZ PASS ruta real, botín, disparo automático y celda
+OZ PASS almacén y fin de ventajas
+OZ PASS cables del buggy
+OZ PASS reparación táctil del buggy
+OZ PASS subir al buggy
+OZ PASS bajar y esquivar
+OZ PASS nueve mejoras permanentes
+OZ PASS turbo, batería y torreta
+OZ PASS cruce en buggy 0
+OZ PASS cruce en buggy 1
+OZ PASS rescate por daño y penalización
+OZ PASS estación de oxígeno
+OZ PASS bloqueo del motor
+OZ PASS ventaja temporal
+OZ PASS reina derrotada con fuego automático
+OZ PASS registro
+OZ PASS abrir banco 0
+OZ PASS banco resuelto 0
+OZ PASS oxígeno activo y salud protegida 0
+OZ PASS cargar 0
+OZ PASS rescate por oxígeno y retorno de la pieza
+OZ PASS instalar 0
+OZ PASS abrir banco 1
+OZ PASS banco resuelto 1
+OZ PASS oxígeno activo y salud protegida 1
+OZ PASS cargar 1
+OZ PASS instalar 1
+OZ PASS abrir banco 2
+OZ PASS banco resuelto 2
+OZ PASS oxígeno activo y salud protegida 2
+OZ PASS cargar 2
+OZ PASS instalar 2
+OZ PASS abrir banco 3
+OZ PASS banco resuelto 3
+OZ PASS oxígeno activo y salud protegida 3
+OZ PASS cargar 3
+OZ PASS instalar 3
+OZ PASS abrir banco 4
+OZ PASS banco resuelto 4
+OZ PASS oxígeno activo y salud protegida 4
+OZ PASS cargar 4
+OZ PASS instalar 4
+OZ PASS consola final
+OZ PASS despegue
+OZ PASS créditos y continuación
+OZ PASS reanudación completa
+OZ PLAY OK

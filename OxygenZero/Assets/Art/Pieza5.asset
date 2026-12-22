@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c02a0d3c44f784a868ac07f61e984f4b, type: 3}
+  m_Name: Pieza5
+  m_EditorClassIdentifier: Assembly-CSharp::OxygenZero.PieceDefinition
+  id: 5
+  title: Buggy
+  location: "Garaje de campa\xF1a"
+  instruction: "Une las tres parejas de s\xEDmbolos para arrancar el buggy."
+  confirm: Arrancar
+  success: Buggy reparado
+  icon: {fileID: -1101937857, guid: 83e5186f0e87d4bbb9b0ef7d88766ecd, type: 3}
+  panel: {fileID: 7499908389420071933, guid: c65114b82a2a64465b159bd55772c298, type: 3}
