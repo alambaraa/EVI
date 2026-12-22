@@ -43,6 +43,5 @@ El [ZIP de la entrega](https://github.com/alambaraa/EVI/releases/download/v2.0/O
 - [GDD · Diseño del juego](Documentacion/OXYGEN_ZERO_GDD_2.0.pdf)
 - [Pitch Doc · PowerPoint con el tráiler en la última diapositiva](https://github.com/alambaraa/EVI/releases/download/v2.0/OXYGEN_ZERO_Pitch_Doc_2.0.pptx)
 - [Guía técnica y mecánicas](OxygenZero/README.md)
-- [Galería de 21 capturas](OxygenZero/Capturas) · [Procedencia de los recursos gráficos](OxygenZero/Arte.md)
 
 **Anass Lambaraa** · Entretenimiento y Videojuegos
